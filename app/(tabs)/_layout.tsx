@@ -31,8 +31,43 @@ export default function TabLayout() {
       <Tabs.Screen
         name="index"
         options={{
-          title: "Home",
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="house.fill" color={color} />,
+          title: "Inicio",
+          tabBarIcon: ({ color }) => <IconSymbol size={26} name="house.fill" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name="animales"
+        options={{
+          title: "Animales",
+          tabBarIcon: ({ color }) => <IconSymbol size={26} name="pawprint.fill" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name="salud"
+        options={{
+          title: "Salud",
+          tabBarIcon: ({ color }) => <IconSymbol size={26} name="cross.fill" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name="reproduccion"
+        options={{
+          title: "Reprod.",
+          tabBarIcon: ({ color }) => <IconSymbol size={26} name="heart.fill" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name="nutricion"
+        options={{
+          title: "Nutrición",
+          tabBarIcon: ({ color }) => <IconSymbol size={26} name="leaf.fill" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name="alertas"
+        options={{
+          title: "Alertas",
+          tabBarIcon: ({ color }) => <IconSymbol size={26} name="bell.fill" color={color} />,
         }}
       />
     </Tabs>
